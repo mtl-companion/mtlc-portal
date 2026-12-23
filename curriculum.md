@@ -87,8 +87,13 @@ Test & Measurement (T&M) は、IP化された放送システムを観測し、�
 
 ### DMF MXLシリーズ
 
-- 【構想中】MXL CBC/Radio-Canada ハンズオン
-  - CBC/Radio-Canadaが提供するmxl-hands-onプログラムを体験します。
-  - コンテナ間でMXLを使ってメディアフローを扱い、DMF/MXLの基本的な考え方に触れます。
+- 【公開中】[MXL CBC/Radio-Canada ハンズオン](https://github.com/mtl-companion/mtlc-mxl-cbcrc-hands-on)
+  - CBC/Radio-Canadaが公開している教材「mxl-hands-on」をもとに、日本語の説明を足したものです。
+  - コンテナの間でMXLを使って映像と音声を受け渡し、その中身をファイル、数字、画面で確かめながら、DMF/MXLの基本的な考え方に触れます。
+  - Ubuntu（x86_64）のマシンを1台使います。
+
+- 【構想中】MXL SDK の歩き方
+  - MXL CBC/Radio-Canada ハンズオンの続きとして、コンテナの中に隠れていたMXLのSDKに触れます。
+  - SDKのWebサイトとGitHubのどこに何があるかを見たあと、SDKを自分の手でビルドし、小さなプログラムからMXLを呼び出す予定です。
 
 [Portalへ](README.md)
